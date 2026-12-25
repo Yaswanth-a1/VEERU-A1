@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-label="Footer - YASWANTH">
+  <title>Footer - YASWANTH</title>
+  <defs>
+
+    <linearGradient id="foot-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0a18"/>
+      <stop offset="52%" stop-color="#18112e"/>
+      <stop offset="100%" stop-color="#110d22"/>
+    </linearGradient>
+    <radialGradient id="foot-aur1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9d8df1" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#6e56cf" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="foot-aur2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cbbef9" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#7c66dc" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="foot-aur3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8a9f5" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#5e47b8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="foot-dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.85" fill="#b8a9f5" fill-opacity="0.13"/>
+    </pattern>
+    <filter id="foot-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="foot-softblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="foot-clip">
+      <rect x="0" y="0" width="1000" height="112" rx="18"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+
+    .aurora-a { animation: auroraA 16s ease-in-out infinite alternate; transform-origin: center; }
+    .aurora-b { animation: auroraB 20s ease-in-out infinite alternate; transform-origin: center; }
+    .aurora-c { animation: auroraC 18s ease-in-out infinite alternate; transform-origin: center; }
+    .bokeh { animation: bokehFloat 12s ease-in-out infinite alternate; }
+    .twinkle { animation: twinklePulse 4.5s ease-in-out infinite alternate; }
+    @keyframes auroraA {
+      0% { transform: translate(0px, 0px) scale(1); opacity: 0.48; }
+      100% { transform: translate(34px, -22px) scale(1.08); opacity: 0.65; }
+    }
+    @keyframes auroraB {
+      0% { transform: translate(0px, 0px) scale(1.04); opacity: 0.42; }
+      100% { transform: translate(-38px, 24px) scale(0.96); opacity: 0.60; }
+    }
+    @keyframes auroraC {
+      0% { transform: translate(0px, 0px) scale(1); opacity: 0.35; }
+      100% { transform: translate(22px, 28px) scale(1.1); opacity: 0.52; }
+    }
+    @keyframes bokehFloat {
+      0% { transform: translateY(0px) scale(1); }
+      100% { transform: translateY(-10px) scale(1.06); }
+    }
+    @keyframes twinklePulse {
+      0% { opacity: 0.18; }
+      50% { opacity: 0.85; }
+      100% { opacity: 0.25; }
+    }
+    
+  </style>
+
+  <g clip-path="url(#foot-clip)">
+    <rect width="1000" height="112" rx="18" fill="url(#foot-bg)"/>
+  <ellipse class="aurora-a" cx="220" cy="31" rx="340" ry="50" fill="url(#foot-aur1)"/>
+  <ellipse class="aurora-b" cx="780" cy="76" rx="360" ry="51" fill="url(#foot-aur2)"/>
+  <ellipse class="aurora-c" cx="520" cy="17" rx="280" ry="38" fill="url(#foot-aur3)"/>
+  <rect width="1000" height="112" rx="18" fill="url(#foot-dotgrid)"/>
+  <circle class="bokeh" cx="409.7" cy="36.8" r="18.3" fill="#d4c8ff" fill-opacity="0.07" filter="url(#foot-softblur)" style="animation-delay:4.56s"/>
+  <circle class="bokeh" cx="715.3" cy="58.0" r="30.8" fill="#b8a9f5" fill-opacity="0.06" filter="url(#foot-softblur)" style="animation-delay:3.74s"/>
+  <circle class="bokeh" cx="426.3" cy="63.2" r="19.2" fill="#d4c8ff" fill-opacity="0.11" filter="url(#foot-softblur)" style="animation-delay:2.24s"/>
+  <circle class="bokeh" cx="839.8" cy="37.6" r="25.1" fill="#b8a9f5" fill-opacity="0.06" filter="url(#foot-softblur)" style="animation-delay:3.4s"/>
+  <circle class="bokeh" cx="920.0" cy="57.8" r="32.6" fill="#d4c8ff" fill-opacity="0.08" filter="url(#foot-softblur)" style="animation-delay:2.42s"/>
+  <circle class="twinkle" cx="555.9" cy="50.0" r="1.37" fill="#b8a9f5" style="animation-delay:4.2s;animation-duration:3.01s"/>
+  <circle class="twinkle" cx="885.8" cy="64.4" r="2.17" fill="#b8a9f5" style="animation-delay:1.61s;animation-duration:3.36s"/>
+  <circle class="twinkle" cx="173.0" cy="79.3" r="1.67" fill="#b8a9f5" style="animation-delay:4.42s;animation-duration:5.25s"/>
+  <circle class="twinkle" cx="187.7" cy="24.8" r="1.12" fill="#d8ceff" style="animation-delay:3.08s;animation-duration:3.89s"/>
+  <circle class="twinkle" cx="627.3" cy="27.4" r="1.7" fill="#d8ceff" style="animation-delay:1.71s;animation-duration:3.15s"/>
+  <circle class="twinkle" cx="211.6" cy="79.0" r="0.97" fill="#d8ceff" style="animation-delay:0.95s;animation-duration:3.47s"/>
+  <circle class="twinkle" cx="813.4" cy="26.1" r="2.12" fill="#b8a9f5" style="animation-delay:2.14s;animation-duration:2.95s"/>
+  <circle class="twinkle" cx="850.8" cy="64.0" r="1.87" fill="#f5f2ff" style="animation-delay:2.74s;animation-duration:3.86s"/>
+  <circle class="twinkle" cx="132.4" cy="39.7" r="2.19" fill="#b8a9f5" style="animation-delay:1.84s;animation-duration:5.2s"/>
+  <circle class="twinkle" cx="325.6" cy="55.9" r="1.2" fill="#d8ceff" style="animation-delay:1.16s;animation-duration:5.03s"/>
+  <circle class="twinkle" cx="197.3" cy="21.8" r="1.27" fill="#f5f2ff" style="animation-delay:2.64s;animation-duration:2.92s"/>
+  <circle class="twinkle" cx="381.4" cy="42.9" r="1.96" fill="#b8a9f5" style="animation-delay:1.74s;animation-duration:4.92s"/>
+  <circle class="twinkle" cx="107.3" cy="86.4" r="2.1" fill="#d8ceff" style="animation-delay:3.25s;animation-duration:3.84s"/>
+  <circle class="twinkle" cx="239.9" cy="84.3" r="1.19" fill="#b8a9f5" style="animation-delay:3.24s;animation-duration:3.07s"/>
+  <circle class="twinkle" cx="712.8" cy="33.5" r="1.95" fill="#d8ceff" style="animation-delay:3.03s;animation-duration:3.45s"/>
+  <circle class="twinkle" cx="440.4" cy="92.7" r="2.05" fill="#f5f2ff" style="animation-delay:1.89s;animation-duration:5.16s"/>
+  <circle class="twinkle" cx="503.0" cy="88.6" r="2.04" fill="#d8ceff" style="animation-delay:3.55s;animation-duration:4.19s"/>
+  <circle class="twinkle" cx="433.4" cy="39.3" r="2.16" fill="#d8ceff" style="animation-delay:3.72s;animation-duration:3.21s"/>
+  <rect x="0.75" y="0.75" width="998.5" height="110.5" rx="17.5" fill="none" stroke="#46367a" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="500" y="48" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f5f2ff">Thanks for visiting · YASWANTH</text>
+    <text x="500" y="76" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9c90c9">@veeru · Auto-refreshed daily via GitHub Actions</text>
+  </g>
+</svg>

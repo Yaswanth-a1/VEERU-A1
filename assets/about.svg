@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="About YASWANTH (@veeru)">
+  <title>About YASWANTH (@veeru)</title>
+  <defs>
+
+    <linearGradient id="about-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0a18"/>
+      <stop offset="52%" stop-color="#18112e"/>
+      <stop offset="100%" stop-color="#110d22"/>
+    </linearGradient>
+    <radialGradient id="about-aur1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9d8df1" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#6e56cf" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="about-aur2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cbbef9" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#7c66dc" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="about-aur3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b8a9f5" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#5e47b8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#18112e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="about-dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="0.85" fill="#b8a9f5" fill-opacity="0.13"/>
+    </pattern>
+    <filter id="about-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="about-softblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="about-clip">
+      <rect x="0" y="0" width="1000" height="540" rx="18"/>
+    </clipPath>
+    
+    <linearGradient id="about-strap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6e56cf"/>
+      <stop offset="100%" stop-color="#b8a9f5"/>
+    </linearGradient>
+    <clipPath id="about-faceclip">
+      <rect x="142" y="138" width="128" height="128" rx="20"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+
+    .aurora-a { animation: auroraA 16s ease-in-out infinite alternate; transform-origin: center; }
+    .aurora-b { animation: auroraB 20s ease-in-out infinite alternate; transform-origin: center; }
+    .aurora-c { animation: auroraC 18s ease-in-out infinite alternate; transform-origin: center; }
+    .bokeh { animation: bokehFloat 12s ease-in-out infinite alternate; }
+    .twinkle { animation: twinklePulse 4.5s ease-in-out infinite alternate; }
+    @keyframes auroraA {
+      0% { transform: translate(0px, 0px) scale(1); opacity: 0.48; }
+      100% { transform: translate(34px, -22px) scale(1.08); opacity: 0.65; }
+    }
+    @keyframes auroraB {
+      0% { transform: translate(0px, 0px) scale(1.04); opacity: 0.42; }
+      100% { transform: translate(-38px, 24px) scale(0.96); opacity: 0.60; }
+    }
+    @keyframes auroraC {
+      0% { transform: translate(0px, 0px) scale(1); opacity: 0.35; }
+      100% { transform: translate(22px, 28px) scale(1.1); opacity: 0.52; }
+    }
+    @keyframes bokehFloat {
+      0% { transform: translateY(0px) scale(1); }
+      100% { transform: translateY(-10px) scale(1.06); }
+    }
+    @keyframes twinklePulse {
+      0% { opacity: 0.18; }
+      50% { opacity: 0.85; }
+      100% { opacity: 0.25; }
+    }
+    
+    .lanyard {
+      transform-origin: 206px 0px;
+      animation: swingCard 5.2s ease-in-out infinite alternate;
+    }
+    @keyframes swingCard {
+      0% { transform: rotate(-2.2deg); }
+      100% { transform: rotate(2.2deg); }
+    }
+    
+  </style>
+
+  <g clip-path="url(#about-clip)">
+    <rect width="1000" height="540" rx="18" fill="url(#about-bg)"/>
+  <ellipse class="aurora-a" cx="220" cy="151" rx="340" ry="243" fill="url(#about-aur1)"/>
+  <ellipse class="aurora-b" cx="780" cy="367" rx="360" ry="248" fill="url(#about-aur2)"/>
+  <ellipse class="aurora-c" cx="520" cy="86" rx="280" ry="183" fill="url(#about-aur3)"/>
+  <rect width="1000" height="540" rx="18" fill="url(#about-dotgrid)"/>
+  <circle class="bokeh" cx="899.4" cy="490.7" r="35.4" fill="#d4c8ff" fill-opacity="0.06" filter="url(#about-softblur)" style="animation-delay:3.55s"/>
+  <circle class="bokeh" cx="386.4" cy="200.2" r="31.4" fill="#9582e8" fill-opacity="0.07" filter="url(#about-softblur)" style="animation-delay:0.08s"/>
+  <circle class="bokeh" cx="457.7" cy="36.2" r="16.1" fill="#9582e8" fill-opacity="0.1" filter="url(#about-softblur)" style="animation-delay:2.53s"/>
+  <circle class="bokeh" cx="620.0" cy="236.2" r="32.5" fill="#d4c8ff" fill-opacity="0.06" filter="url(#about-softblur)" style="animation-delay:0.21s"/>
+  <circle class="bokeh" cx="648.4" cy="329.5" r="37.3" fill="#d4c8ff" fill-opacity="0.08" filter="url(#about-softblur)" style="animation-delay:4.56s"/>
+  <circle class="bokeh" cx="940.4" cy="162.4" r="37.4" fill="#b8a9f5" fill-opacity="0.09" filter="url(#about-softblur)" style="animation-delay:4.89s"/>
+  <circle class="bokeh" cx="704.8" cy="314.6" r="24.7" fill="#b8a9f5" fill-opacity="0.09" filter="url(#about-softblur)" style="animation-delay:1.09s"/>
+  <circle class="bokeh" cx="531.6" cy="355.3" r="26.5" fill="#d4c8ff" fill-opacity="0.09" filter="url(#about-softblur)" style="animation-delay:0.49s"/>
+  <circle class="bokeh" cx="66.6" cy="159.6" r="27.7" fill="#d4c8ff" fill-opacity="0.11" filter="url(#about-softblur)" style="animation-delay:1.98s"/>
+  <circle class="twinkle" cx="885.7" cy="291.4" r="2.06" fill="#f5f2ff" style="animation-delay:2.05s;animation-duration:3.37s"/>
+  <circle class="twinkle" cx="121.3" cy="414.2" r="1.82" fill="#b8a9f5" style="animation-delay:3.73s;animation-duration:3.42s"/>
+  <circle class="twinkle" cx="155.3" cy="394.6" r="1.03" fill="#f5f2ff" style="animation-delay:1.72s;animation-duration:3.97s"/>
+  <circle class="twinkle" cx="71.9" cy="227.4" r="0.93" fill="#f5f2ff" style="animation-delay:3.64s;animation-duration:4.59s"/>
+  <circle class="twinkle" cx="794.0" cy="498.0" r="1.6" fill="#d8ceff" style="animation-delay:4.45s;animation-duration:4.75s"/>
+  <circle class="twinkle" cx="33.4" cy="416.4" r="1.54" fill="#b8a9f5" style="animation-delay:0.17s;animation-duration:3.49s"/>
+  <circle class="twinkle" cx="207.6" cy="490.3" r="2.14" fill="#b8a9f5" style="animation-delay:0.97s;animation-duration:3.07s"/>
+  <circle class="twinkle" cx="644.1" cy="366.8" r="1.63" fill="#f5f2ff" style="animation-delay:1.07s;animation-duration:3.06s"/>
+  <circle class="twinkle" cx="886.4" cy="241.9" r="1.35" fill="#b8a9f5" style="animation-delay:4.02s;animation-duration:4.92s"/>
+  <circle class="twinkle" cx="681.0" cy="225.6" r="1.8" fill="#f5f2ff" style="animation-delay:3.73s;animation-duration:4.46s"/>
+  <circle class="twinkle" cx="544.1" cy="232.0" r="1.29" fill="#f5f2ff" style="animation-delay:3.87s;animation-duration:4.39s"/>
+  <circle class="twinkle" cx="814.8" cy="71.1" r="1.72" fill="#d8ceff" style="animation-delay:1.5s;animation-duration:4.25s"/>
+  <circle class="twinkle" cx="257.4" cy="499.4" r="1.0" fill="#f5f2ff" style="animation-delay:2.53s;animation-duration:4.21s"/>
+  <circle class="twinkle" cx="873.0" cy="502.5" r="1.94" fill="#d8ceff" style="animation-delay:4.45s;animation-duration:3.51s"/>
+  <circle class="twinkle" cx="381.6" cy="415.1" r="1.08" fill="#b8a9f5" style="animation-delay:3.9s;animation-duration:3.33s"/>
+  <circle class="twinkle" cx="47.1" cy="348.5" r="1.87" fill="#d8ceff" style="animation-delay:4.3s;animation-duration:3.89s"/>
+  <circle class="twinkle" cx="480.9" cy="366.0" r="1.6" fill="#d8ceff" style="animation-delay:2.5s;animation-duration:4.17s"/>
+  <circle class="twinkle" cx="273.9" cy="520.9" r="1.19" fill="#d8ceff" style="animation-delay:0.28s;animation-duration:5.11s"/>
+  <circle class="twinkle" cx="767.0" cy="358.1" r="1.69" fill="#d8ceff" style="animation-delay:1.31s;animation-duration:3.63s"/>
+  <circle class="twinkle" cx="793.8" cy="155.0" r="2.11" fill="#b8a9f5" style="animation-delay:0.72s;animation-duration:2.91s"/>
+  <circle class="twinkle" cx="478.6" cy="297.3" r="1.23" fill="#f5f2ff" style="animation-delay:1.25s;animation-duration:3.03s"/>
+  <circle class="twinkle" cx="879.0" cy="517.9" r="1.09" fill="#f5f2ff" style="animation-delay:1.67s;animation-duration:4.41s"/>
+  <circle class="twinkle" cx="285.5" cy="407.0" r="0.91" fill="#f5f2ff" style="animation-delay:0.17s;animation-duration:4.84s"/>
+  <circle class="twinkle" cx="256.7" cy="515.2" r="1.72" fill="#d8ceff" style="animation-delay:0.19s;animation-duration:4.9s"/>
+  <circle class="twinkle" cx="211.2" cy="303.2" r="1.71" fill="#b8a9f5" style="animation-delay:3.51s;animation-duration:3.27s"/>
+  <circle class="twinkle" cx="399.5" cy="361.2" r="1.28" fill="#b8a9f5" style="animation-delay:0.35s;animation-duration:5.18s"/>
+  <circle class="twinkle" cx="601.2" cy="36.8" r="1.06" fill="#f5f2ff" style="animation-delay:3.36s;animation-duration:5.36s"/>
+  <circle class="twinkle" cx="607.0" cy="86.7" r="1.85" fill="#b8a9f5" style="animation-delay:2.11s;animation-duration:4.64s"/>
+  <circle class="twinkle" cx="784.3" cy="40.1" r="0.96" fill="#f5f2ff" style="animation-delay:3.42s;animation-duration:3.07s"/>
+  <circle class="twinkle" cx="147.3" cy="63.0" r="2.01" fill="#d8ceff" style="animation-delay:0.93s;animation-duration:3.91s"/>
+  <rect x="0.75" y="0.75" width="998.5" height="538.5" rx="17.5" fill="none" stroke="#46367a" stroke-opacity="0.65" stroke-width="1.5"/>
+
+    <!-- Swinging ID Card on Lanyard -->
+    <g class="lanyard">
+      <polygon points="186,0 226,0 218,74 194,74" fill="url(#about-strap)" opacity="0.9"/>
+      <rect x="190" y="68" width="32" height="18" rx="5" fill="#9c90c9" stroke="#e6e0ff" stroke-width="1"/>
+      <rect x="66" y="84" width="280" height="416" rx="18" fill="#1a1434" fill-opacity="0.9" stroke="#b8a9f5" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="176" y="96" width="60" height="7" rx="3.5" fill="#0d0a18" stroke="#3f316d" stroke-width="1"/>
+
+      <!-- Headshot -->
+      <rect x="139" y="135" width="134" height="134" rx="22" fill="none" stroke="#b8a9f5" stroke-opacity="0.7" stroke-width="2"/>
+      <image x="142" y="138" width="128" height="128" clip-path="url(#about-faceclip)" preserveAspectRatio="xMidYMid slice" href="data:image/webp;base64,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"/>
+
+      <!-- Identity -->
+      <text x="206" y="302" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.0" font-weight="800" fill="#f5f2ff" filter="url(#about-glow)">YASWANTH</text>
+      <text x="206" y="330" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.9" font-weight="600" fill="#cbbef9">Software Developer &amp; Creative Coder</text>
+      <text x="206" y="354" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#9c90c9">Open Source &amp; Systems Explorer</text>
+
+      <rect x="132" y="374" width="148" height="24" rx="12" fill="#261d47" stroke="#3f316d" stroke-width="1"/>
+      <text x="206" y="390" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6e0ff">@veeru</text>
+
+      <!-- Barcode -->
+      <g>
+        <rect x="96.0" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.89"/><rect x="100.6" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.66"/><rect x="104.6" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.75"/><rect x="109.7" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.79"/><rect x="112.8" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.81"/><rect x="117.4" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.72"/><rect x="122.5" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.72"/><rect x="125.8" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.76"/><rect x="129.1" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.62"/><rect x="135.7" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.69"/><rect x="139.0" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.76"/><rect x="142.1" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.57"/><rect x="145.9" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.86"/><rect x="149.7" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.74"/><rect x="154.3" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.62"/><rect x="157.4" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.75"/><rect x="163.2" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.82"/><rect x="168.6" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.73"/><rect x="173.2" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.76"/><rect x="178.0" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.93"/><rect x="182.0" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.58"/><rect x="186.6" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.77"/><rect x="190.4" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.89"/><rect x="193.5" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.77"/><rect x="200.1" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.81"/><rect x="206.7" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.66"/><rect x="210.5" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.88"/><rect x="215.6" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.84"/><rect x="218.9" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.71"/><rect x="222.0" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.6"/><rect x="226.0" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.58"/><rect x="230.0" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.56"/><rect x="235.8" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.83"/><rect x="240.6" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.69"/><rect x="244.6" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.77"/><rect x="250.4" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.86"/><rect x="253.5" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.9"/><rect x="259.3" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.86"/><rect x="263.9" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.69"/><rect x="270.5" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.83"/><rect x="276.3" y="422.0" width="3.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.76"/><rect x="282.1" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.75"/><rect x="287.5" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.77"/><rect x="292.3" y="422.0" width="1.8" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.57"/><rect x="296.3" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.68"/><rect x="299.4" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.56"/><rect x="302.5" y="422.0" width="1.6" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.82"/><rect x="305.6" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.8"/><rect x="309.5" y="422.0" width="2.4" height="38.0" rx="0.6" fill="#cbbef9" fill-opacity="0.78"/>
+      </g>
+      <text x="206" y="476" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="2.4" fill="#9c90c9">ID · VEERU</text>
+    </g>
+
+    <!-- Right side header + repo cards -->
+    <text x="394" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="#b8a9f5">PUBLIC REPOSITORIES</text>
+    <rect x="576" y="39" width="44" height="22" rx="11" fill="#271d4a" stroke="#3f316d" stroke-width="1"/>
+    <text x="598" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e6e0ff">0</text>
+    
+      <g>
+        <rect x="394" y="92" width="560" height="398" rx="16" fill="#1a1434" fill-opacity="0.76" stroke="#3f316d" stroke-width="1.3"/>
+        <circle cx="674" cy="212" r="36" fill="#b8a9f5" fill-opacity="0.14" stroke="#b8a9f5" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="674" cy="212" r="10" fill="#cbbef9" fill-opacity="0.8"/>
+        <text x="674" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f5f2ff">0 Public Repositories Yet</text>
+        <text x="674" y="316" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#c9bfe8">@veeru currently has 0 public non-fork repositories.</text>
+        <text x="674" y="344" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9c90c9">This panel updates automatically via GitHub Actions as new repos launch.</text>
+        <rect x="554" y="378" width="240" height="34" rx="17" fill="#231b42" stroke="#3f316d" stroke-width="1"/>
+        <text x="674" y="399" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#cbbef9">Followers: 2  ·  API: REST</text>
+      </g>
+  </g>
+</svg>
